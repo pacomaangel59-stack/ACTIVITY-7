@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>ACTIVITY 7</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #fff;
+        margin: 20px;
+    }
+
+    h1 {
+        text-align: center;
+        color: #000;
+        background: linear-gradient(to right, #f08080, #ffcc66, #a3d977);
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+    h3 {
+        margin: 5px 0;
+    }
+
+    table  {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 30px;
+    }
+
+    th, td {
+        border: 1px solid #f4a5a5;
+        padding: 10px;
+        text-align: center;
+        vertical-align: top;
+    }
+
+    th {
+        background: #fff0e0;
+        font-weight: bold;
+    }
+
+    td {
+        background-color: #fffaf8;
+    }
+
+    ol, ul, dl {
+        text-align: left;
+        margin: 0;
+        padding-left: 20px;
+    }
+
+    dt {
+        font-weight: bold;
+        color: #333;
+    }
+
+    dd {
+        margin-left: 20px;
+        margin-bottom: 10px;
+    }
+
+    /* --- SECOND TABLE: Image Table --- */
+    .image-table {
+        width: 70%;               /* Make smaller than the first table */
+        margin: 0 auto 30px;      /* Center the table horizontally */
+        border-collapse: collapse;
+    }
+
+    .image-table th {
+        background: #fff0e0;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .image-table td {
+        border: 2px solid #f2b6c1;
+        background-color: #fff;
+        text-align: center;
+        font-size: 14px;          /* Smaller text */
+        padding: 8px;             /* Less spacing */
+    }
+
+    .image-table img {
+        width: 80px;              /* Smaller images */
+        height: 80px;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .caption {
+        font-weight: bold;
+        color: #333;
+        margin-top: 5px;
+    }
+
+</style>
+</head>
+<body>
+
+<h3>Angel S. Pacoma & 10-Maka Diyos</h3>
+<h3>Activity 7</h3>
+
+<!-- FIRST TABLE -->
+<h1>Lists in HTML</h1>
+<table>
+    <tr>
+        <th>Ordered List</th>
+        <th>Unordered List</th>
+        <th>Description List</th>
+    </tr>
+    <tr>
+        <td>
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Bootstrap</li>
+                <li>JavaScript</li>
+                <li>C#</li>
+                <li>SQL</li>
+            </ol>
+        </td>
+        <td>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Bootstrap</li>
+                <li>JavaScript</li>
+                <li>C#</li>
+                <li>SQL</li>
+            </ul>
+        </td>
+        <td>
+            <dl>
+                <dt>HTML</dt>
+                <dd>HTML is the standard markup language for creating Web pages.</dd>
+                <dt>CSS</dt>
+                <dd>CSS is the language we use to style an HTML document.</dd>
+                <dt>JavaScript</dt>
+                <dd>JavaScript is the programming language of the Web.</dd>
+            </dl>
+        </td>
+    </tr>
+</table>
+
+<!-- SECOND TABLE -->
+<h1>Image Inside The Table</h1>
+<table class="image-table">
+    <tr>
+        <th>Sanrio Characters</th>
+        <th>Disney Cartoon</th>
+        <th>Disney Princess</th>
+    </tr>
+    <tr>
+        <td><img src="img/cinnamoroll-pictures-vyc64jzpmoc073gd.jpg" alt="Cinnamoroll"><br>Cinnamoroll</td> 
+        <td><img src="img/5014b560b4bca741ed68a02d15985387 (1).jpg" alt="Mickey Mouse"><br>Mickey Mouse</td>
+        <td><img src="img/s-l1600_869805c7-c424-4bf6-8ca7-a350d4a20cee_1024x1024.jpg" alt="Cinderella"><br>Cinderella</td>
+    </tr>
+    <tr>
+        <td><img src="img/mymelody6_480x480.png"
+        alt="My Melody"><br>My Melody</td>
+        <td><img src="img/f9251a775465273e1fa2b7c090d50191.jpg" alt="Goofy"><br>Goofy</td>
+        <td><img src="img/953358f36be6776e7977fedf96ba5cf7.jpg" lt="Ariel"><br>Ariel</td>
+    </tr>
+    <tr>
+        <td><img src="img/33ae82de2fd153f2b89566e3ff7c1406.jpg" alt="Kuromi"><br>Kuromi</td>
+        <td><img src="img/2ab679946a0634684f3035639188b8f5.jpg" alt="Donald Duck"><br>Donald Duck</td>
+        <td><img src="img/ce37b2f3c101eb0b5b131fced090ad25.jpg" alt="Snow White"><br>Snow White</td>
+    </tr>
+</table>
+
+</body>
+</html>
